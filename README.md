@@ -147,3 +147,11 @@ portfolio.add(StudyNote(
 - 생성된 Markdown 파일을 GitHub에 업로드해야 한다.
 - 학습 내용이 적은 경우에는 직접 작성하는 방식이 더 간단할 수 있다.
 - 객체 생성 이후 속성을 직접 변경하는 것까지 제한하지는 않는다.
+
+## 7. 실행 방법
+
+1. portfolio.py 파일을 다운로드한다.
+2. Python IDLE에서 portfolio.py 파일을 연다.
+3. F5를 눌러 프로그램을 실행한다.
+4. 생성된 study.md 파일의 내용을 확인한다.
+5. 생성된 study.md 파일을 GitHub 저장소에 업로드한다.
