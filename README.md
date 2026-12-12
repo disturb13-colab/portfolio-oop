@@ -156,3 +156,4 @@ portfolio.add(StudyNote(
 3. F5를 눌러 프로그램을 실행한다.
 4. 생성된 study.md 파일의 내용을 확인한다.
 5. 생성된 study.md 파일을 GitHub 저장소에 업로드한다.
+6. GitHub Pages를 통해 생성된 학습 내용 페이지를 확인한다.
